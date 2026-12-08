@@ -1,0 +1,4 @@
+# Autor: Maria Eduarda Marques dos Santos
+__pycache__/
+*.pyc
+venv/
